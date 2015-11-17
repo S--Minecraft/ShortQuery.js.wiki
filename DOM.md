@@ -92,23 +92,18 @@ IE8(2016/01/11でサポート終了されるそうです)以下では動作し�
 
 ### `DOM.getClass()` `DOM.class()`
 classを取得します  
-IE9以下では動作しません(IE9でも動作するようにするつもりです)
 
 ### `DOM.setClass(class)` `DOM.class(class)`
 配列または文字列(一つの場合など)でclassを設定します
 
 ### `DOM.addClass(class)`
 classを追加します  
-IE9以下では動作しません(IE9でも動作するようにするつもりです)
 
 ### `DOM.removeClass(class)`
 classを削除します  
-IE9以下では動作しません(IE9でも動作するようにするつもりです)
 
 ### `DOM.toggleClass(class)`
 classをトグルします  
-IEでは動作しません(IE9～では動作するようにするつもりです)
 
 ### `DOM.hasClass(class)`
 classがついているか確認します  
-IE9以下では動作しません(IE9でも動作するようにするつもりです)
