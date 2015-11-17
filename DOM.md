@@ -1,4 +1,4 @@
-# ShortQuery
+# DOM
 `ShortQuery`と`$$`は同値です
 
 ## DOM取得
