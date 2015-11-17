@@ -13,7 +13,7 @@ id名でDOMを取得します
 ### `$$.class(class)` `$$.C(class)`
 `document.getElementsByClassName(class)`のショートハンドです  
 class名でDOMを取得します  
-IE8以下では動作しません
+IE8以下(2016/01/11でサポート終了されるそうです)では動作しません
 
 ### `$$.tag(tag)` `$$.T(tag)`
 `document.getElementsByTagName(tag)`のショートハンドです  
@@ -42,7 +42,7 @@ DOMを作成します
 ### `DOM.childClass()` `DOM.C()`
 `DOM.getElementsByClassName()`のショートハンドです  
 class名からそのDOMの子のDOMを取得します  
-IE8以下では動作しません
+IE8以下(2016/01/11でサポート終了されるそうです)では動作しません
 
 ### `DOM.childTag()` `DOM.T()`
 `DOM.getElementsByTagName()`のショートハンドです  
@@ -75,7 +75,7 @@ CSSと同じクエリからそのDOMの子のDOMを取得します
 
 ### `DOM.removeChildren(DOM)`
 そのDOMの子をすべて削除します  
-IE8以下では動作しません
+IE8(2016/01/11でサポート終了されるそうです)以下では動作しません
 
 ## DOMプロパティ取得
 ### `DOM.getAttr(attrName)` `DOM.attr(attrName)`
@@ -98,16 +98,16 @@ classを取得します
 
 ### `DOM.addClass(class)`
 classを追加します  
-IE9以下では動作しません
+IE9以下では動作しません(IE9でも動作するようにするつもりです)
 
 ### `DOM.removeClass(class)`
 classを削除します  
-IE9以下では動作しません
+IE9以下では動作しません(IE9でも動作するようにするつもりです)
 
 ### `DOM.toggleClass(class)`
 classをトグルします  
-IE9以下では動作しません
+IEでは動作しません(IE9～では動作するようにするつもりです)
 
 ### `DOM.hasClass(class)`
 classがついているか確認します  
-IE9以下では動作しません
+IE9以下では動作しません(IE9でも動作するようにするつもりです)
