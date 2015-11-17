@@ -91,7 +91,8 @@ IE8(2016/01/11でサポート終了されるそうです)以下では動作し�
 属性を削除します
 
 ### `DOM.getClass()` `DOM.class()`
-classを取得します
+classを取得します  
+IE9以下では動作しません(IE9でも動作するようにするつもりです)
 
 ### `DOM.setClass(class)` `DOM.class(class)`
 配列または文字列(一つの場合など)でclassを設定します
