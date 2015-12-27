@@ -70,10 +70,10 @@ CSSと同じクエリからそのDOMの子のDOMを取得します
 ### `DOM.addAfter(DOM)`
 そのDOMの後にDOMを追加します
 
-### `DOM.remove(DOM)`
+### `DOM.remove()`
 そのDOMを削除します
 
-### `DOM.removeChildren(DOM)`
+### `DOM.removeChildren()`
 そのDOMの子をすべて削除します  
 IE8(2016/01/11でサポート終了されるそうです)以下では動作しません
 
