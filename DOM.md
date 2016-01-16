@@ -57,18 +57,18 @@ CSSと同じクエリからそのDOMの子のDOMを1つ取得します
 CSSと同じクエリからそのDOMの子のDOMを取得します
 
 ## DOM追加/削除
-### `DOM.addLast(DOM)`
-`DOM.appendChild(DOM)`のショートハンドです  
-そのDOMの子の最後にDOMを追加します
+### `DOM.addLast(DOM1)`
+`DOM.appendChild(DOM1)`のショートハンドです  
+そのDOMの子の最後にDOM1を追加します
 
-### `DOM.addFirst(DOM)`
-そのDOMの子の最初にDOMを追加します
+### `DOM.addFirst(DOM1)`
+そのDOMの子の最初にDOM1を追加します
 
-### `DOM.addBefore(DOM)`
-そのDOMの前にDOMを追加します
+### `DOM.addBefore(DOM1)`
+そのDOMの前にDOM1を追加します
 
-### `DOM.addAfter(DOM)`
-そのDOMの後にDOMを追加します
+### `DOM.addAfter(DOM1)`
+そのDOMの後にDOM1を追加します
 
 ### `DOM.remove()`
 そのDOMを削除します
